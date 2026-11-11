@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Go toolchain bumped to 1.27.4.
+
 ## [0.7.9] - 2026-10-19
 
 ### Added
